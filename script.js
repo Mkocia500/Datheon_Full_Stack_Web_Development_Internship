@@ -1,4 +1,3 @@
-
 document.addEventListener('DOMContentLoaded', () => {
 
   // EMAILJS CONFIGURATION
@@ -116,19 +115,19 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const projectData = {
 
-    'f5-cosmetics': {
-      tag: 'E-Commerce • JavaScript • Node.js',
-      title: 'F5Cosmetics E-Commerce Platform',
-      desc: 'An e-commerce platform developed to provide customers with an online shopping experience for cosmetics and beauty products.',
+    telemetry: {
+      tag: 'Telemetry • React • Vite • OpenWeatherMap',
+      title: 'Live Weather Telemetry Application',
+      desc: 'An atmospheric monitoring dashboard built with React and Vite using the OpenWeatherMap API. Features dynamic weather-reactive themes, current telemetry metrics, a toggleable 3-hour detailed forecast strip, a 5-day daily forecast grid, and race-condition-safe city searches.',
       tech: [
+        'React',
         'JavaScript',
-        'Node.js',
-        'Supabase',
-        'HTML5',
+        'Vite',
         'CSS3',
+        'OpenWeatherMap API',
         'Git'
       ],
-      repo: 'https://github.com/Mkocia500/f5cosmetics',
+      repo: 'https://github.com/Mkocia500/Datheon_Full_Stack_Web_Development_Internship',
       demo: ''
     },
 
@@ -146,6 +145,22 @@ document.addEventListener('DOMContentLoaded', () => {
       ],
       repo: 'https://github.com/Mkocia500/Datheon_Full_Stack_Web_Development_Internship',
       demo: 'https://mkociamart.netlify.app/'
+    },
+
+    'f5-cosmetics': {
+      tag: 'E-Commerce • JavaScript • Node.js',
+      title: 'F5Cosmetics E-Commerce Platform',
+      desc: 'An e-commerce platform developed to provide customers with an online shopping experience for cosmetics and beauty products.',
+      tech: [
+        'JavaScript',
+        'Node.js',
+        'Supabase',
+        'HTML5',
+        'CSS3',
+        'Git'
+      ],
+      repo: 'https://github.com/Mkocia500/f5cosmetics',
+      demo: ''
     },
 
     'student-reg': {
