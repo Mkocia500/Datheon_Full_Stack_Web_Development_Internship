@@ -128,7 +128,7 @@ document.addEventListener('DOMContentLoaded', () => {
         'Git'
       ],
       repo: 'https://github.com/Mkocia500/Datheon_Full_Stack_Web_Development_Internship',
-      demo: ''
+      demo: 'https://weather-telemetry-mkocia.netlify.app/'
     },
 
     ecommerce: {
